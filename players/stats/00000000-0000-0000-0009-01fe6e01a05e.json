@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "minecraft:stick": 4,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:cherry_planks": 8
+    },
+    "minecraft:mined": {
+      "minecraft:cherry_log": 5,
+      "minecraft:grass_block": 4
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 7137,
+      "minecraft:walk_one_cm": 25279,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 110,
+      "minecraft:play_time": 7137,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 58,
+      "minecraft:time_since_death": 7137,
+      "minecraft:sprint_one_cm": 4272,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 1725,
+      "minecraft:total_world_time": 7137,
+      "minecraft:fly_one_cm": 2237
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 4,
+      "minecraft:cherry_log": 5
+    }
+  },
+  "DataVersion": 4790
+}
