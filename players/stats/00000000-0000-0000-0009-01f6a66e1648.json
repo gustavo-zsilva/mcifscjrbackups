@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "minecraft:bread": 6
+    },
+    "minecraft:killed_by": {
+      "minecraft:zombie": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 2,
+      "minecraft:wheat": 19
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 9872,
+      "minecraft:walk_one_cm": 19246,
+      "minecraft:leave_game": 4,
+      "minecraft:walk_under_water_one_cm": 45,
+      "minecraft:damage_taken": 350,
+      "minecraft:damage_dealt": 18,
+      "minecraft:play_time": 10467,
+      "minecraft:jump": 244,
+      "minecraft:time_since_death": 8948,
+      "minecraft:sprint_one_cm": 87113,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 5281,
+      "minecraft:swim_one_cm": 15034,
+      "minecraft:total_world_time": 10467,
+      "minecraft:fly_one_cm": 35433,
+      "minecraft:walk_on_water_one_cm": 1860,
+      "minecraft:deaths": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:wheat_seeds": 42,
+      "minecraft:wheat": 19
+    },
+    "minecraft:used": {
+      "minecraft:bread": 4,
+      "minecraft:wheat_seeds": 19
+    }
+  },
+  "DataVersion": 4790
+}
