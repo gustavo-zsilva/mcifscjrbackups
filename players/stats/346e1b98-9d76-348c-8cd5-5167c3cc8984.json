@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:dirt": 2
+    },
+    "minecraft:mined": {
+      "minecraft:dirt": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 16410,
+      "minecraft:open_chest": 3,
+      "minecraft:time_since_rest": 5536,
+      "minecraft:fall_one_cm": 645,
+      "minecraft:walk_one_cm": 8592,
+      "minecraft:total_world_time": 5536,
+      "minecraft:fly_one_cm": 5820,
+      "minecraft:damage_taken": 10,
+      "minecraft:play_time": 5536,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 29,
+      "minecraft:time_since_death": 5536
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 2
+    }
+  },
+  "DataVersion": 4790
+}
