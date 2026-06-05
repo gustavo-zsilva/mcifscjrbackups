@@ -1,0 +1,10 @@
+{
+  "provider": "mojang",
+  "argument": "LucasMoggi",
+  "value": {
+    "name": "textures",
+    "value": "ewogICJ0aW1lc3RhbXAiIDogMTc4MDYzNjI5OTYzMCwKICAicHJvZmlsZUlkIiA6ICJkNjIwMmY1MGVmNGM0MTk5OGNjNzdlZjNhMDU3NTU4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMdWNhc01vZ2dpIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NiNDU2NzFmMjhmODcxNDI4YmUxZGYxM2ZjMzIwNWRjMDcyNTdjOGQzZWRkN2I0MWZhNzhlYjI5ZWYyMTVmNmMiCiAgICB9CiAgfQp9",
+    "signature": "Tbi15RgpwgSI8vVL5jXmEP6BU8tXPt1cSsIWOWW5fMUzxmXBdmD8d+Ry2HIxVKardnzeYKuhH5DMaJ8Bb2uoNqiX/B6uTpLX/A8JdJLgry4ry484sRUFoy/j9QGxfLifsCdcHMxKO5Lgfktqks/yk4IgAZOIsT7jAmfaN1PFRPL+qV/Fd8UwsiPaes4iPK4hu9BX86B228YUhtzw+jEocKer+xO4xNI9wFZL+yifgIVE3eLuyYcix4o0gQw/oDVYk2rkYsPM+A5DlE+l1hHTHy+8h2ZAWu3gCp3SKgfQzST2tLgEEUpxs8LzlNK/1IOkNYIy3Px2Bg7euUo/sYgUpqv8cOBkadhImTxubI0emLVPeRYfiH/G5/2nnOyl+zKUF8FyUvEBFHMvJhq6wcqyv+BvONeOmm3rb9xMmrxAR8casaqGNBCPyuM4UF9jkgoVWaGQWxndA8Zj0o9FIosI8QHyNPBExV6etdsO+Pjs2qbfNcakeMFkvtq2+JAngd+st9OrS/F1LmSEHsxem8bPiL716ci74vFB5TENVN5yLoKWaMzw29SQQlaV9FGxPIK0rGldWXFe8SyNgDDnXrzIB1v2wIBHQ00WYxtyasnU6yjTZTZxNhjd9UitdoDEPYs3v8E+vtiBGO1OKs6HjzceO0qgdKkp/EPq/SJyGFA12Gg\u003d"
+  },
+  "version": 1
+}
