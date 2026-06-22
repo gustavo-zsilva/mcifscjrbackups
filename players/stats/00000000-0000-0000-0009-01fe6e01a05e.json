@@ -1,0 +1,63 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 5,
+      "minecraft:time_since_rest": 15255,
+      "minecraft:walk_one_cm": 49921,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 130,
+      "minecraft:damage_dealt": 10,
+      "minecraft:play_time": 15255,
+      "minecraft:jump": 147,
+      "minecraft:time_since_death": 15255,
+      "minecraft:interact_with_furnace": 1,
+      "minecraft:sprint_one_cm": 16509,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 3950,
+      "minecraft:total_world_time": 15255,
+      "minecraft:fly_one_cm": 4850,
+      "minecraft:crouch_one_cm": 4167,
+      "minecraft:sneak_time": 3336
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 8,
+      "minecraft:furnace": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:cherry_planks": 12,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:mined": {
+      "minecraft:powder_snow": 8,
+      "minecraft:short_grass": 1,
+      "minecraft:cherry_log": 8,
+      "minecraft:oak_leaves": 4,
+      "minecraft:crafting_table": 3,
+      "minecraft:leaf_litter": 1,
+      "minecraft:coal_ore": 4,
+      "minecraft:grass_block": 4,
+      "minecraft:iron_ore": 1,
+      "minecraft:stone": 22
+    },
+    "minecraft:used": {
+      "minecraft:cherry_log": 3,
+      "minecraft:wooden_axe": 16,
+      "minecraft:crafting_table": 3,
+      "minecraft:wooden_pickaxe": 6,
+      "minecraft:furnace": 1,
+      "minecraft:stone_pickaxe": 21,
+      "minecraft:dirt": 4,
+      "minecraft:cobblestone": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 4,
+      "minecraft:coal": 4,
+      "minecraft:cobblestone": 21,
+      "minecraft:crafting_table": 3,
+      "minecraft:cherry_log": 6,
+      "minecraft:raw_iron": 1
+    }
+  },
+  "DataVersion": 4790
+}
