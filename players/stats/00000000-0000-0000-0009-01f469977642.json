@@ -1,0 +1,83 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:zombie": 2
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 25,
+      "minecraft:crafting_table": 1,
+      "minecraft:wooden_pickaxe": 31,
+      "minecraft:egg": 2,
+      "minecraft:stone_pickaxe": 12,
+      "minecraft:bread": 4,
+      "minecraft:dirt": 9
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:cherry_log": 3,
+      "minecraft:dirt": 12,
+      "minecraft:crafting_table": 1,
+      "minecraft:birch_log": 6,
+      "minecraft:leaf_litter": 8,
+      "minecraft:oak_log": 21,
+      "minecraft:coal_ore": 10,
+      "minecraft:grass_block": 5,
+      "minecraft:pink_petals": 1,
+      "minecraft:stone": 25
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 4451,
+      "minecraft:walk_one_cm": 61446,
+      "minecraft:leave_game": 6,
+      "minecraft:walk_under_water_one_cm": 1362,
+      "minecraft:damage_taken": 970,
+      "minecraft:boat_one_cm": 76256,
+      "minecraft:play_time": 40641,
+      "minecraft:damage_dealt": 9,
+      "minecraft:jump": 254,
+      "minecraft:time_since_death": 9783,
+      "minecraft:play_record": 1,
+      "minecraft:sprint_one_cm": 161205,
+      "minecraft:open_chest": 2,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:fall_one_cm": 8050,
+      "minecraft:total_world_time": 40641,
+      "minecraft:swim_one_cm": 7115,
+      "minecraft:fly_one_cm": 35184,
+      "minecraft:walk_on_water_one_cm": 3817,
+      "minecraft:crouch_one_cm": 2503,
+      "minecraft:sneak_time": 771,
+      "minecraft:deaths": 3
+    },
+    "minecraft:crafted": {
+      "minecraft:stone_sword": 1,
+      "minecraft:stick": 12,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:oak_planks": 24,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:egg": 80,
+      "minecraft:dirt": 25,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:cobblestone": 42,
+      "minecraft:oak_planks": 11,
+      "minecraft:crafting_table": 2,
+      "minecraft:cherry_log": 2,
+      "minecraft:bread": 55,
+      "minecraft:leaf_litter": 22,
+      "minecraft:coal": 20,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:music_disc_cat": 1,
+      "minecraft:oak_log": 36,
+      "minecraft:stone_sword": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:birch_log": 12,
+      "minecraft:pink_petals": 2
+    }
+  },
+  "DataVersion": 4790
+}
