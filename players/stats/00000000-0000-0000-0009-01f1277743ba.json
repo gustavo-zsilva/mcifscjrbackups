@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:player": 3,
+      "minecraft:zombie": 1
+    },
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 5,
+      "minecraft:dirt": 4,
+      "minecraft:leaf_litter": 2,
+      "minecraft:pink_petals": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 360,
+      "minecraft:walk_one_cm": 21370,
+      "minecraft:leave_game": 4,
+      "minecraft:walk_under_water_one_cm": 144,
+      "minecraft:damage_taken": 1067,
+      "minecraft:damage_dealt": 88,
+      "minecraft:play_time": 20705,
+      "minecraft:jump": 315,
+      "minecraft:time_since_death": 357,
+      "minecraft:sprint_one_cm": 119338,
+      "minecraft:fall_one_cm": 11957,
+      "minecraft:swim_one_cm": 9150,
+      "minecraft:total_world_time": 20705,
+      "minecraft:fly_one_cm": 57963,
+      "minecraft:walk_on_water_one_cm": 2844,
+      "minecraft:crouch_one_cm": 5087,
+      "minecraft:sneak_time": 4030,
+      "minecraft:climb_one_cm": 660,
+      "minecraft:deaths": 4
+    },
+    "minecraft:used": {
+      "minecraft:leaf_litter": 1,
+      "minecraft:cooked_mutton": 3,
+      "minecraft:white_bed": 1,
+      "minecraft:dirt": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 2,
+      "minecraft:dirt": 4,
+      "minecraft:cooked_mutton": 11,
+      "minecraft:white_bed": 1
+    }
+  },
+  "DataVersion": 4790
+}
