@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:diamond_spear": 1,
+      "minecraft:coal": 4,
+      "minecraft:dirt": 6,
+      "minecraft:cooked_cod": 17,
+      "minecraft:cobblestone": 21,
+      "minecraft:crafting_table": 3,
+      "minecraft:cherry_log": 6,
+      "minecraft:golden_apple": 1,
+      "minecraft:raw_iron": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:furnace": 1,
+      "minecraft:stick": 8,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:cherry_planks": 12,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 5,
+      "minecraft:time_since_rest": 22496,
+      "minecraft:walk_one_cm": 81075,
+      "minecraft:leave_game": 5,
+      "minecraft:walk_under_water_one_cm": 498,
+      "minecraft:damage_taken": 370,
+      "minecraft:play_time": 22496,
+      "minecraft:damage_dealt": 13,
+      "minecraft:damage_absorbed": 40,
+      "minecraft:jump": 267,
+      "minecraft:time_since_death": 22496,
+      "minecraft:interact_with_furnace": 1,
+      "minecraft:sprint_one_cm": 16509,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 13778,
+      "minecraft:total_world_time": 22496,
+      "minecraft:fly_one_cm": 6853,
+      "minecraft:walk_on_water_one_cm": 5733,
+      "minecraft:crouch_one_cm": 4167,
+      "minecraft:sneak_time": 3336
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:powder_snow": 8,
+      "minecraft:cherry_log": 8,
+      "minecraft:oak_leaves": 5,
+      "minecraft:crafting_table": 3,
+      "minecraft:leaf_litter": 1,
+      "minecraft:coal_ore": 4,
+      "minecraft:grass_block": 6,
+      "minecraft:iron_ore": 1,
+      "minecraft:stone": 22
+    },
+    "minecraft:used": {
+      "minecraft:cherry_log": 3,
+      "minecraft:golden_apple": 1,
+      "minecraft:wooden_axe": 16,
+      "minecraft:crafting_table": 3,
+      "minecraft:wooden_pickaxe": 6,
+      "minecraft:furnace": 1,
+      "minecraft:stone_pickaxe": 21,
+      "minecraft:dirt": 6,
+      "minecraft:cooked_cod": 5,
+      "minecraft:cobblestone": 7
+    }
+  },
+  "DataVersion": 4790
+}
